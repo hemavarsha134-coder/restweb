@@ -1,0 +1,60 @@
+
+        body {
+            background-color: lightpink;
+            background-size: 100% 400px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: lightpink;
+        }
+          
+        
+        .nav {
+            background-color: #333;
+            text-align: center;
+            padding: 15px;
+         
+        }
+
+        .nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        
+            
+
+        .h1{
+            font-size: 100px;
+          color: #E75480;
+          text-align: center;
+          margin-top: 15px;
+          letter-spacing: 4px;
+        }
+        h2{
+            color: gainsboro;
+        }
+
+        p{
+            font-size: 20px;
+            color: antiquewhite;
+            font-style: italic;
+        }
+
+        .footer
+        {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #fff;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .details {
+          margin-left: 50px;
+        }
